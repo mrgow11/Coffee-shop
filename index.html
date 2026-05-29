@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Template</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav-bar">
+    <div class="logo">
+      <img src="/img/logo.png" alt="">
+      <h3>Cafe House</h3>
+    </div>
+
+    <ul class="nav-links mb-0" id="navLinks">
+      <li><a href="#">HOME</a></li>
+      <li><a href="#">TODAY SPECIALS</a></li>
+      <li><a href="#">MENU</a></li>
+      <li><a href="#">CONTACT</a></li>
+    </ul>
+    <div>
+      <!-- From Uiverse.io by vinodjangid07 -->
+      <div class="navbtns">
+        <input id="checkbox" type="checkbox" />
+          <label class="switch" for="checkbox">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="slider">
+              <path
+                d="M288 32c0-17.7-14.3-32-32-32s-32 14.3-32 32V256c0 17.7 14.3 32 32 32s32-14.3 32-32V32zM143.5 120.6c13.6-11.3 15.4-31.5 4.1-45.1s-31.5-15.4-45.1-4.1C49.7 115.4 16 181.8 16 256c0 132.5 107.5 240 240 240s240-107.5 240-240c0-74.2-33.8-140.6-86.6-184.6c-13.6-11.3-33.8-9.4-45.1 4.1s-9.4 33.8 4.1 45.1c38.9 32.3 63.5 81 63.5 135.4c0 97.2-78.8 176-176 176s-176-78.8-176-176c0-54.4 24.7-103.1 63.5-135.4z"
+              ></path>
+            </svg>
+          </label>
+
+        <div class="menu-toggle" id="menuToggle">☰</div>
+      </div>
+      
+  </nav>
+  
+  <!-- Hero section -->
+  
+  <section class="hero container-fluid">
+
+    <div class="herobg">
+        <img src="/img/herobg.png" alt="">
+        <img class="bg2img" src="/img/bg2img.png" alt="">
+    </div>
+
+    <div class="bulbs d-flex justify-content-around">
+      <div class="bulb-1 d-flex flex-column">
+        <img src="/img/light.png" alt="">
+        <img class="bulb-shadow" src="/img/light-shadow.png" alt="">
+      </div>
+      <div class="bulb-2 d-flex flex-column">
+        <img src="/img/light.png" alt="">
+        <img class="bulb-shadow" src="/img/light-shadow.png" alt="">
+      </div>
+      <div class="bulb-3 d-flex flex-column">
+        <img src="/img/light.png" alt="">
+        <img class="bulb-shadow" src="/img/light-shadow.png" alt="">
+      </div>
+        
+        
+    </div>
+    <div class="hero-content">
+      <h2 class=" text-light"><img src="/img/header-line.png" alt="">Welcome to <img src="/img/header-line.png" alt=""></h2>
+      <h1>CAFE HOUSE</h1>
+      <p class=" text-center text-light z-3 para">Cafe House template is a mobile-friendly responsive Bootstrap v3.3.5 layout by templatemo. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculusnec quam felis, ultricies nec, pellentesque eu, pretium quis, sem.</p>
+      <div class="pb-5">
+        <button class="hero-btn">
+          <img src="/img/tm-brown-button.png" alt="">
+          <p>DETAILS</p>
+        </button>
+      </div>
+    </div>
+  </section>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#332E28" fill-opacity="1" d="M0,0L9.6,5.3C19.2,11,38,21,58,74.7C76.8,128,96,224,115,261.3C134.4,299,154,277,173,240C192,203,211,149,230,128C249.6,107,269,117,288,106.7C307.2,96,326,64,346,74.7C364.8,85,384,139,403,176C422.4,213,442,235,461,240C480,245,499,235,518,234.7C537.6,235,557,245,576,245.3C595.2,245,614,235,634,240C652.8,245,672,267,691,234.7C710.4,203,730,117,749,85.3C768,53,787,75,806,90.7C825.6,107,845,117,864,106.7C883.2,96,902,64,922,74.7C940.8,85,960,139,979,181.3C998.4,224,1018,256,1037,240C1056,224,1075,160,1094,144C1113.6,128,1133,160,1152,160C1171.2,160,1190,128,1210,112C1228.8,96,1248,96,1267,128C1286.4,160,1306,224,1325,256C1344,288,1363,288,1382,256C1401.6,224,1421,160,1430,128L1440,96L1440,0L1430.4,0C1420.8,0,1402,0,1382,0C1363.2,0,1344,0,1325,0C1305.6,0,1286,0,1267,0C1248,0,1229,0,1210,0C1190.4,0,1171,0,1152,0C1132.8,0,1114,0,1094,0C1075.2,0,1056,0,1037,0C1017.6,0,998,0,979,0C960,0,941,0,922,0C902.4,0,883,0,864,0C844.8,0,826,0,806,0C787.2,0,768,0,749,0C729.6,0,710,0,691,0C672,0,653,0,634,0C614.4,0,595,0,576,0C556.8,0,538,0,518,0C499.2,0,480,0,461,0C441.6,0,422,0,403,0C384,0,365,0,346,0C326.4,0,307,0,288,0C268.8,0,250,0,230,0C211.2,0,192,0,173,0C153.6,0,134,0,115,0C96,0,77,0,58,0C38.4,0,19,0,10,0L0,0Z"></path></svg>  <!-- about section -->
+
+      <section class="abtcontainer mt-lg-0 mt-5  container overflow-hidden">
+
+        <h2 class="text-center my-4 fw-bolder">Popular Categories</h2>
+        <div class="coffeegif">
+          <img src="/img/Coffee Mizo Sticker by szeretemamizot.gif" alt="">
+        </div>
+        <div class="abtcontent  row justify-content-center">
+          <div class="col-12 col-lg-10 abtmain px-2">
+
+            <div class="row g-0">
+
+              <!-- LEFT SIDE -->
+              <div class="menucats col-12 col-md-4 col-lg-3">
+                
+                <button class="menubtn border-0 py-5 w-100 active">
+                  <p class="mb-0 fw-bold fs-5">Apartments</p>
+                </button>
+
+                <button class="menubtn border-0 py-5 w-100">
+                  <p class="mb-0">Food & Drinks</p>
+                </button>
+
+                <button class="menubtn border-0 py-5 w-100">
+                  <p class="mb-0">Car parking</p>
+                </button>
+
+                <button class="menubtn border-0 py-5 w-100">
+                  <p class="mb-0">Shopping</p>
+                </button>
+
+                <button class="menubtn border-0 py-5 w-100">
+                  <p class="mb-0">Peace</p>
+                </button>
+
+              </div>
+
+              <!-- RIGHT SIDE -->
+              <div class="col-12 col-md-8 col-lg-9 menuimgsection">
+                
+                <div class="row h-100">
+
+                  <!-- TEXT -->
+                  <div class="col-12 col-lg-5 menutxt p-4">
+                    <h3 class="text-center text-light">
+                      Shopping List: Images from Unsplash
+                    </h3>
+
+                    <p>
+                      Image credits go to Unsplash website that provides free stock photos.
+                    </p>
+
+                    <button class="button mt-5">
+                      <div>
+                        <div>
+                          <div>Discover more</div>
+                        </div>
+                      </div>
+                    </button>
+                  </div>
+
+                  <!-- IMAGE -->
+                  <div class="col-12 col-lg-7 px-0">
+                    <img class="w-100 menu-img img-fluid" src="/img/img-1.jpg" alt="">
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+        <div class="cycling">
+          <img class="cycle" src="/img/cycling.gif" alt="">
+          <img class="tree" src="/img/Big Tree Art Sticker by Royal Enfield.gif" alt="">
+          <img class="grass" src="/img/Tall Grass Fox Sticker by Willem Dafriend.gif" alt="">
+        </div>
+      </section>
+      
+      <section class="banner">
+        
+        <div class="bgm"></div>
+
+          <div class="content">
+            <section class="section">
+              <h2>Taste your soul...</h2>
+              <div class="bannercon d-flex">
+                
+                <div class="animated-text w-100 d-flex justify-content-between" >
+                  <div class=" d-flex align-items-center justify-content-sm-between">
+                    <img src="/img/gif.gif" alt="">
+                    <h1>Enjoy your snacks!</h1>
+                  </div>
+                  
+                  <div class=" d-flex align-items-center">
+                    <h4>With Your Loved Ones...!</h4>
+                    <img style="width: 100px; height: 100px;" src="/img/I Love You Sticker by ircha_gram.gif" alt="">
+                  </div>
+                  
+                </div>
+                
+              </div>
+              
+              
+            </section>
+          <div>
+              
+            </div>
+        </div>
+      </section>
+      <!-- next section -->
+      <section>
+        <div class="container">
+
+          <div id="flipCarousel" class="carousel slide" data-bs-ride="carousel">
+
+            <div class="carousel-inner">
+
+              <!-- Slide 1 -->
+              <div class="carousel-item active">
+                <div class="row g-4">
+
+                  <div class="col-md-4">
+                    <div class="flip-card">
+                      <div class="flip-card-inner">
+
+                        <div class="flip-card-front">
+                          <div class="cardimg h-100">
+                            <img src="/img/img-1.jpg" alt="">
+                            <p class="righttext">🌿 plant-based</p>
+                            <p class="lefttext">sourdough</p>
+                          </div>
+                          
+                        </div>
+
+                        <div class="flip-card-back">
+                          <h3>More Details</h3>
+                          <p>HTML, CSS, JS, Bootstrap</p>
+                          <button>Explore</button>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-4">
+                    <div class="flip-card">
+                      <div class="flip-card-inner">
+
+                        <div class="flip-card-front">
+                          <div class="cardimg h-100">
+                            <img src="/img/img-2.jpg" alt="">
+                            <p class="righttext">🍫 winter elixir</p>
+                            <p class="lefttext">single origin cocoa</p>
+                          </div>
+                        </div>
+
+                        <div class="flip-card-back">
+                          <h3>Cardamom Rose Bun</h3>
+                          <p>Swirled with cardamom sugar, orange zest rose glaze & pistachio crumble.</p>
+                          <button>Explore</button>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-4">
+                    <div class="flip-card">
+                      <div class="flip-card-inner">
+                        
+                        <div class="flip-card-front">
+                          <div class="cardimg h-100">
+                            <img src="/img/img-3.jpg" alt="">
+                            <p class="righttext">⚡ cold bar</p>
+                            <p class="lefttext">nitro spark</p>
+                          </div>
+                        </div>
+
+                        <div class="flip-card-back">
+                          <h3>Machine Learning</h3>
+                          <p>Python, Pandas, ML Models</p>
+                          <button>Explore</button>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="carousel-item">
+                <div class="row g-4">
+
+                  <div class="col-md-4">
+                    <div class="flip-card">
+                      <div class="flip-card-inner">
+
+                        <div class="flip-card-front">
+                          <div class="cardimg h-100">
+                            <img src="/img/img-4.png" alt="">
+                            <p class="righttext mt-0">baked today</p>
+                            <p class="lefttext">flaky & spiced</p>
+                          </div>
+                        </div>
+
+                        <div class="flip-card-back">
+                          <h3>Node & Express</h3>
+                          <p>API and server handling</p>
+                          <button>Explore</button>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-4">
+                    <div class="flip-card">
+                      <div class="flip-card-inner">
+
+                        <div class="flip-card-front">
+                          <div class="cardimg h-100">
+                            <img src="/img/img-5.png" alt="">
+                            <div class="righttext">
+                              <p class="mb-0">Signature</p>
+                            </div>
+                            
+                            <p class="lefttext">slow pour</p>
+                          </div>
+                        </div>
+
+                        <div class="flip-card-back">
+                          <h3>SQL & MongoDB</h3>
+                          <p>Store and manage data</p>
+                          <button>Explore</button>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-4">
+                    <div class="flip-card">
+                      <div class="flip-card-inner">
+
+                        <div class="flip-card-front">
+                          <div class="cardimg h-100">
+                            <img src="/img/img-1.jpg" alt="">
+                            <p class="righttext">organic</p>
+                            <p class="lefttext">ceremonial grade</p>
+                          </div>
+                        </div>
+
+                        <div class="flip-card-back">
+                          <h3>Hosting</h3>
+                          <p>Vercel, Netlify, Render</p>
+                          <button>Explore</button>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#flipCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#flipCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+            </button>
+
+          </div>
+
+        </div>
+
+      </section>
+      
+      <section>
+        <div class="demo-content">
+            <div class="hero-mock">
+              <i class="fas fa-mug-hot" style="font-size: 2.6rem; color: #b87c4f; margin-bottom: 12px; display: inline-block;"></i>
+              <h1>🌿 Cozy Bean Café</h1>
+              <p class="mt-3">Artisan coffee · Fresh pastries · Relaxing atmosphere<br>Scroll down to experience our warm footer crafted with Bootstrap & custom CSS.</p>
+              <a href="#" class="btn btn-cafe-outline mt-2">✨ Explore our story</a>
+            </div>
+            <div class="mapcontainer">
+              
+              <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d903.9960623015188!2d78.14346937890781!3d9.984419583062905!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sin!4v1778311088318!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- contact section -->
+          <section class=" container contactmain">
+            <div class="row row-cols-1 row-cols-lg-2 p-2 p-lg-5 mb-2">
+              <div class="col contactbg">
+                <img class=" img-fluid" src="/img/contactbg.png" alt="">
+              </div>
+              <div class="col form">
+                <div class="openimg">
+                  <img class="img-fluid" src="/img/opem.png" alt="">
+                </div>
+                <h1 class=" text-center my-5">Contact Us...</h1>
+                <form method="POST" class="row px-3 px-lg-5" action="https://formspree.io/f/xkoyqeqw">
+                  <div class="col-md-6 mb-3">
+                    <label for="" class=" form-label fw-bold">First Name</label>
+                    <input name="First Name:" type="text" class=" form-control" placeholder="Enter Firstname...">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="" class=" form-label fw-bold">Last Name</label>
+                    <input name="Last Name" type="text" class=" form-control" placeholder="Enter Lastname...">
+                  </div>
+                  <div class=" col-12 mb-3">
+                    <label for="" class="form-label fw-bold">Email</label>
+                    <input name="Email" type="email" class="form-control" placeholder="Enter Email...">
+                  </div>
+                  <div class=" col-12 mb-3">
+                    <label for="" class=" form-label fw-bold">Phone</label>
+                    <input name="Phone Number" type="text" class="form-control" placeholder="Enter Phone">
+                  </div>
+                  <div class=" col-12 mb-3">
+                    <label for="" class=" form-label fw-bold">City</label>
+                    <select name="City" class="form-select">
+                      <option selected>Choose city</option>
+                      <option>Madurai</option>
+                      <option >Chennai</option>
+                    </select>
+
+                  </div>
+                  <div class=" col-12 mb-3">
+                    <label class="form-label fw-bold">Message</label>
+                    <textarea name="Message" class="form-control" placeholder="Enter Your Message"></textarea>
+                  </div>
+
+                  <div class=" col-12 mb-3">
+                    <button class=" submit" type="submit">Send Message</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </section>
+          
+          <footer class="cafe-footer">
+            
+            <div class="container py-5">
+              <div class="row g-4">
+                
+                <div class="col-lg-4 col-md-6">
+                  <div class="mb-3">
+                    <span class="footer-widget-title">Cozy Bean</span>
+                  </div>
+                  <p class="mb-3" style="max-width: 95%;">A warm hideaway in the heart of the city. Organic beans, homemade desserts, and a space that feels like home. Since 2015.</p>
+                  <div class="mt-3">
+                    <div class="d-flex gap-3 social-icons justify-content-start justify-content-md-start">
+                      <a href="#" aria-label="Facebook" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                      <a href="#" aria-label="Tripadvisor"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                  </div>
+                  <div class="payment-badges mt-4">
+                    <i class="fab fa-cc-visa" title="Visa"></i>
+                    <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+                    <i class="fab fa-cc-amex" title="Amex"></i>
+                    <i class="fab fa-apple-pay" title="Apple Pay"></i>
+                    <i class="fab fa-google-pay" title="Google Pay"></i>
+                  </div>
+                </div>
+
+                
+                <div class="col-lg-2 col-md-6">
+                  <h3 class="footer-widget-title" style="font-size: 1.25rem;">Explore</h3>
+                  <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-chevron-right" style="font-size: 0.7rem;"></i> Our Menu</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right" style="font-size: 0.7rem;"></i> Locations</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right" style="font-size: 0.7rem;"></i> Gift Cards</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right" style="font-size: 0.7rem;"></i> Events & reservations</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right" style="font-size: 0.7rem;"></i> Loyalty Rewards</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right" style="font-size: 0.7rem;"></i> Careers</a></li>
+                  </ul>
+                </div>
+
+                
+                <div class="col-lg-3 col-md-6">
+                  <h3 class="footer-widget-title" style="font-size: 1.25rem;">Visit us</h3>
+                  <div class="footer-contact-info">
+                    <p><i class="fas fa-map-pin me-2"></i> 214 Coffee Lane, Downtown<br>  &nbsp; Brewville, BV 90210</p>
+                    <p><i class="fas fa-phone-alt me-2"></i> <a href="tel:+1234567890" style="color:#e7dcc8; text-decoration: none;">+1 (234) 567-890</a></p>
+                    <p><i class="far fa-envelope me-2"></i> <a href="mailto:hello@cozybean.com" style="color:#e7dcc8; text-decoration: none;">hello@cozybean.com</a></p>
+                    <hr class="my-3">
+                    <p><i class="far fa-clock me-2"></i> <strong>Mon - Fri:</strong> 7:00 AM – 9:00 PM<br>
+                    <i class="far fa-clock me-2"></i> <strong>Sat - Sun:</strong> 8:00 AM – 10:00 PM</p>
+                  </div>
+                </div>
+
+                
+                <div class="col-lg-3 col-md-6">
+                  <h3 class="footer-widget-title" style="font-size: 1.25rem;">Fresh brews</h3>
+                  <p>Get 10% off on your first order. Subscribe to our newsletter for seasonal updates & coffee tips.</p>
+                  <div class="newsletter-simulate">
+                    <form action="#" method="post" onsubmit="return false;"> 
+                      <div class="input-group-custom">
+                        <input type="email" name="email" placeholder="Your email address" required>
+                        <button type="submit" class="subscribe-btn">Subscribe</button>
+                      </div>
+                      <p class="small mt-2" style="font-size: 0.7rem; opacity: 0.75;"><i class="fas fa-shield-alt"></i> No spam, only latte love.</p>
+                    </form>
+                  </div>
+                  <div class="mt-3 d-none d-lg-block">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='28' height='28' fill='%23d9a13b'%3E%3Cpath d='M2 8.5L12 2l10 6.5L12 15 2 8.5z M12 22L2 15.5 2 9 12 22z M22 9v6.5L12 22 12 9 22 9z'/%3E%3C/svg%3E" alt="coffee leaf" style="opacity: 0.6; width: 36px;">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            
+            <div class="footer-bottom">
+              <div class="container">
+                <div class="row align-items-center gy-2">
+                  <div class="col-md-6 text-center text-md-start">
+                    <span>© 2025 Cozy Bean Cafe — All rights reserved.</span>
+                  </div>
+                  <div class="col-md-6 text-center text-md-end">
+                    <small>
+                      <a href="#" class="me-3">Privacy Policy</a>
+                      <a href="#" class="me-3">Terms of Service</a>
+                      <a href="#">Accessibility</a>
+                    </small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </footer>
+      </section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script>
+  const toggle = document.getElementById("menuToggle");
+  const nav = document.getElementById("navLinks");
+
+  toggle.addEventListener("click", () => {
+    nav.classList.toggle("active")
+  })
+
+  const off = document.getElementById("checkbox")
+  const bulbs = document.querySelectorAll(".bulb-shadow")
+
+  off.addEventListener("click", () => {
+    if (off.checked) {
+      bulbs.forEach(bulb => {
+        bulb.classList.add("visible");
+      });
+    } else {
+      bulbs.forEach(bulb => {
+        bulb.classList.remove("visible");
+      })
+    }
+  })
+
+</script>
+</body>
+</html>
